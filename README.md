@@ -2,7 +2,7 @@
 
 Final project of the Programming for Data Science course, DIA5, ESILV.
 
-Team: Ayoub LAMCHICHI - DIA5, Lina ZAAG, Hechmi CHEMLI, Jean VASSEUR.
+Team: Hechmi CHEMLI (team head), Ayoub LAMCHICHI - DIA5, Lina ZAAG, Jean VASSEUR.
 
 ## Dataset
 
@@ -14,7 +14,7 @@ The full month has about 3.9 million trips. The repository contains a random sam
 
 ## Files
 
-projet_dia_notebook.ipynb: the notebook with all the functions, the four queries and the main function.
+CHEMLI_notebook.ipynb: the notebook with all the functions, the four queries and the main function.
 
 data/processed/yellow_tripdata_2026-09_sample10.parquet: the 10 percent sample used in the notebook.
 
