@@ -1,0 +1,11 @@
+# Environnements et caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+
+# Données brutes volumineuses (re-téléchargeables via le notebook)
+data/raw/yellow_tripdata_*.parquet
